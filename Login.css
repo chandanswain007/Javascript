@@ -1,0 +1,15 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    background-color: aqua;
+}
+.Title{
+    text-align: center;
+}
+.cont{
+    border: 2px solid black;
+    text-align: center;
+    height: 15vh;
+    width: 30vw;
+    
+}

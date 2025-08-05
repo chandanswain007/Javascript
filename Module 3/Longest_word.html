@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const findLongestWord = (str) => {
+    const words = str.split(" ");
+    return words.reduce((longest, word) => word.length > longest.length ? word : longest, "");
+};
+console.log(findLongestWord("Web Development Tutorial"));
+</script>
+</html>

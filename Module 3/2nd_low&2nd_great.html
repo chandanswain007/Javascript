@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const secondLowestGreatest = (arr) => {
+    const sorted = [...new Set(arr)].sort((a, b) => a - b);
+    return {
+        secondLowest: sorted[1],
+        secondGreatest: sorted[sorted.length - 2]
+    };
+};
+console.log(secondLowestGreatest([1, 2, 3, 4, 5])); // { secondLowest: 2, secondGreatest: 4 }
+</script>
+</html>
